@@ -14,16 +14,41 @@ layout: default
 - [GitHub](https://github.com/cbuchart)
 - [Stack Overflow](https://stackoverflow.com/users/1485885/cbuchart)
 
+## ☕️ About Me
+
+At Avid, I work on [Pro Tools](https://www.avid.com/pro-tools) and provide technical leadership across the Pro Tools teams in charge of the core application, owning music production, post-production, interoperability, editing features, UI/UX. I've participated in multiple projects and features including session import, audio transcription, track markers, support for HiDPI on Windows, a full revamp of the preferences dialog, among others. As part of my Tech Lead role, I work with developers and QA engineers to improve test coverage, automate tests, detect performance regressions, and assess the impact of changes across the application;
+
+One specific area I'm passionate about is performance profiling and code optimization. Performance is a feature, not a nice-to-have. As some specific examples:
+
+- run-time cache for text rendering (10x on 100K+ words, enabling interactive word wrapping),
+- improved marker queries (530x for insertion, 370x for paste, 160x for drawing, in sessions at the 32K-marker limit),
+- timeline counter (vectorization for Apple Silicon, reduce thread idle time, improving glyph cache, deferred processing of non-critical messages),
+- RDP thinning algorithms for automation simplification (12x on a workload containing 200M+ automation breakpoints, with a best case of 1900x),
+- RadixTrie for property maps (reducing view-file reading time by 70%) and unique name generation (75x importing 100K+ audio clips),
+- session import (about 400x of end-to-end speed up through several improvements for large sessions),
+- timeline rendering on Windows (45% less CPU usage through LRU caches, Direct2D batch drawing and improvement of cache keys);
+
+I founded and lead a guild for Performance across Audio Engineering, in charge of performance evaluation, profiling and optimization. The guild also spreads the performance mindset across teams and runs multiple engineering events about optimization. I also drove the creation of Dev Day (an initiative to dedicate 1 day per sprint to non-Product tasks, such as tech-debt, legacy bugs, and nano-hackathons);
+
+In my previous position in the Embedded Team at Wallbox Chargers, I focused on the development of the services running in the chargers (Linux), as well as in the refactoring and migration of legacy components into a micro-services architecture. Additionally, I collaborated with the DevOps and QA Teams in improvements on the GitLab pipeline and other automations;
+
+As part of the software engineering team at STT, my work was centered on the development of applications for motion capture, video processing and 3D scanning, as well as in the design of user interfaces for highly demanding desktop software and mobile applications. I led the development of the video-based motion capture system, optimizing high-speed video recording, integrating Qt and MFC under the same frontend and designing the different analysis tools. At CEIT I focused on the research and development of simulators, medical imaging software and training systems, focusing on GPGPU and algorithm performance;
+
 ## 📚 Studies
 
 - PhD in Computer Science. University of Navarra, Spain. Sep. 2006 - Dec. 2010;
+  - Mention "Sobresaliente cum laude". PhD Thesis. University of Navarra, Spain. 2010;
 - Computer Science, MS. University of Carabobo, Venezuela. May. 2001 - Dec. 2005;
+  - "Summa cum laude" honorific mention. Computer Science, MS. University of Carabobo, Venezuela. 2005;
+  - Top student in my cohort. Computer Science MS. University of Carabobo, Venezuela. Dec. 2005;
+  - Top student in the School of Science and Technology. University of Carabobo, Venezuela. 2001-2002, 2002-2003, 2003-2004, 2004-2005;
 
 ## 💻 Working Experience
 
 ## 💼 Recent Positions
 
 - Senior Principal Software Engineer, Tech Lead. Audio Team, [Avid](https://www.avid.com), Spain (remote). Since Nov. 2022;
+  - Additional team management responsibilities for Pro Tools. Since Sept. 2026;
 - Senior C++ Embedded Software Engineer. [Wallbox](https://wallbox.com), Spain. Sep. 2021 - Nov. 2022;
 - Operating Systems. Invited Professor. Undergraduate course. [TECNUN](https://tecnun.unav.edu), University of Navarra, Spain. Sep. 2011 - Dec. 2021;
 - Senior Software Engineer. [STT Systems](https://www.stt-systems.com), Spain. Feb. 2013 - Sep. 2021;
@@ -32,9 +57,9 @@ layout: default
 
 **Core Technologies:**
 
-- High proficiency in C++ (up to C++17, limited C++20) with 20+ years of experience;
+- High proficiency in C++ with 20+ years of experience, with extensive production experience through C++17 (familiarity with C++20 through 26);
+- Performance profiling (Instruments, Intel VTune, perf), optimization;
 - Long experience with Qt and Boost frameworks;
-- Performance profiling (Instrument, Intel VTune) and code optimization;
 
 **Development & Tools:**
 
@@ -43,12 +68,12 @@ layout: default
 
 **Programming Languages:**
 
-- C, Python, MATLAB, Objective-C, Bash;
+- C, Python, MATLAB, Objective-C, Bash, Swift;
 - Limited or past experience with Java, C#, Visual Basic;
 
 ### 🔬 Interests
 
-- Algorithms performance, code optimization and parallelization;
+- Algorithm performance, code optimization, profiling and parallelization;
 - Technical leadership and mentoring teams to deliver high-quality software products;
 - Human-computer interfaces, user experience, interactive design and natural interfaces;
 - Computer graphics: surface reconstruction, volumetric visualization, virtual reality, CAD, computational geometry;
@@ -64,28 +89,18 @@ layout: default
 - Mobile development (Cocoa Touch, Android SDK);
 - Web technologies (JavaScript, jQuery, HTML5, CSS3, PHP);
 
-## 🖥 Projects
-
-At Avid I'm part of [Pro Tools](https://www.avid.com/pro-tools), being the Tech Lead of the UI Modernization team, in charge of the migration of the frontend to Qt and system APIs. I also was Tech Lead of the team for post-production and interoperability, owning new edition features (markers, data import, speech transcription) and expanding our UI framework (including integration with Qt). As part of my Tech Lead role I also try to improve collaboration between developers and QAs, looking towards improving coverage, automating tests, and analyzing the impact of changes in other areas;
-
-One specific area I'm passionate about is performance profiling and code optimization. As some specific examples: run-time cache for text rendering (10x), improved marker queries (530x for insertion, 370x for paste, 160x for drawing), RDP thinning algorithms for automation simplification (12x on average, best case 1900x), RadixTrie for property maps (3x) and unique name generation (75x), session import (about 400x of accumulated speed up through several improvements);
-
-In my previous position in the Embedded Team at Wallbox Chargers, I focused on the development of the services running in the chargers, as well as in the refactoring and migration of legacy components into a micro-services architecture. Additionally, I collaborated with the DevOps and QA Teams in improvements on the GitLab pipeline and other automations;
-
-As part of the software engineering team at STT, my work was centered on the development of applications for motion capture, video processing and 3D scanning, as well as in the design of user interfaces for highly demanding desktop software and mobile applications. I lead the development of the video-based motion capture system, optimizing high-speed video recording, integrating Qt and MFC under the same frontend and designing the different analysis tools. At CEIT I focused on the research and development of simulators, medical imaging software and training systems;
-
 ### 📀 Other Recent Projects
 
 _Projects under NDA are not listed here._
 
-- [Cycling 2DMA (previously BikeFit by STT Systems)](https://www.stt-systems.com/motion-analysis/2d-optical-motion-capture/cycling-2dma/) is a high speed 2D motion capture application for bike fitting, that provides a quick analysis of the rider’s position and dynamic measures. I'm the project manager as well as the developer of user interface (built on Qt), camera acquisition library (PointGrey and IDS), video management (including our own variation of M-JPEG), data analysis and measurement tools. [C++11, Qt5, Boost, PointGrey SDK, OpenCV, XML]. STT, Spain. 2016-2021;
-- [iSen](https://www.stt-systems.com/motion-analysis/inertial-motion-capture/isen/). I've participated in the design and development of the capture workflow, several plug-ins for video-capture and motion analysis, and the sessions database of this motion analysis tool for STT's IMUs (Inertial Measurement Unit). [C++, Qt5, MFC, Boost, XML, OpenCV, internal libraries]. STT, Spain. 2014-2021;
+- [Cycling 2DMA (previously BikeFit by STT Systems)](https://www.stt-systems.com/motion-analysis/2d-optical-motion-capture/cycling-2dma/) is a high speed 2D motion capture application for bike fitting, that provides a quick analysis of the rider’s position and dynamic measures. I was the project manager as well as the developer of user interface (built on Qt), camera acquisition library (PointGrey and IDS), video management (including our own variation of M-JPEG), data analysis and measurement tools. [C++11, Qt5, Boost, PointGrey SDK, OpenCV, XML]. STT, Spain. 2016-2021;
+- [iSen](https://www.stt-systems.com/motion-analysis/inertial-motion-capture/isen/). I participated in the design and development of the capture workflow, several plug-ins for video-capture and motion analysis, and the sessions database of this motion analysis tool for STT's IMUs (Inertial Measurement Unit). [C++, Qt5, MFC, Boost, XML, OpenCV, internal libraries]. STT, Spain. 2014-2021;
 - Podia Scanner software. Podia is high resolution foot scanner. Podia software comprises all necessary tools to perform accurate measurements. For this, I developed the patients database (see MetaDatabaseUI), the 3D reconstruction module and the measurement tools. Regarding the user interface, I participated in its graphic and interaction design, as well as in its development. [C++11, Qt5, Boost, Eigen, XML, OpenGL 3, GLSL, internal libraries]. STT, Spain. 2013-2021;
 - Licentia is a licensing and encryption system to be used by several STT's products. [C++11, OpenSSL, Qt5, Boost, XML]. STT, Spain, 2014-2021;
 - Scanner Central Station is a dynamic and highly flexible plug-in architecture for STT's scanners. SCS provides both a common and intuitive front end GUI, and a framework for creating the acquisition drivers. [C++11, Qt5, Boost, OpenGL 3, GLSL, internal libraries]. STT, Spain. 2014-2021;
 - ScanStudio is a scanning software suite that unifies different scanner drivers (using Scanner Central Station), post-processing tools and a common models database. It uses a plug-in architecture to allow maximum flexibility and provide developers with a common framework to reduce the development time and guarantee a great integration. ScanStudio is the environment upon which the software of STT's scanners is built. [C++11, Qt5, Boost, internal libraries]. STT, Spain. 2014-2021;
 - MeshProcessingLib is a library that provides high-level data structures and algorithms for point cloud and triangle mesh manipulation, including surface reconstruction, registration, filtering and reshaping. [C++, Boost, PCL, OpenMesh, Eigen]. STT, Spain. 2013-2021;
-- MetaDabaseUI. At STT I've developed a reusable module for database of patients and their individual sessions (scans, motion capture), that can be embedded in any Qt or MFC application as an independent component. This module generates the UI and DB structure from a meta-data file. [C++11, Qt5, XML]. STT, Spain. 2013;
+- MetaDabaseUI. At STT I developed a reusable module for database of patients and their individual sessions (scans, motion capture), that can be embedded in any Qt or MFC application as an independent component. This module generates the UI and DB structure from a meta-data file. [C++11, Qt5, XML]. STT, Spain. 2013;
 
 ### 💿 Past Relevant Projects
 
@@ -94,7 +109,7 @@ _Projects under NDA are not listed here._
 - Portable digital X-ray detector. My main role in this project was in the development of the image processing module of the detector. CEIT, Spain. 2012;
 - mtReconstructionLib. A surface reconstruction library from unorganized points. This a result of my PhD Thesis, and several modules have been used in other projects such as MaxiPlan. [Temporary link](https://sites.google.com/site/dborro/research/3d-reconstruction);
 - Volumetric visualization related projects. Horizontal support to several medical visualization projects of the Simulation Unit of CEIT. [C++, GLSL, OpenGL, CUDA, Cg]. CEIT, Spain. 2008-2013. [Temporary link](https://sites.google.com/site/dborro/research/volumetric-visualization);
-- MaxiPlan: a planning and simulation software for maxillofacial surgery. My participation in this project included: user interface, design of surgery planning through 2D interaction, volumetric visualization and surface reconstruction. [C++/CLI, Windows Forms, OpenGL, Cg]. CEIT, Spain. 2005-2008;
+- MaxiPlan: a planning and simulation software for maxillofacial surgery. My participation in this project included: volumetric visualization and surface reconstruction in the GPU, user interface, design of surgery planning through 2D interaction. [C++/CLI, Windows Forms, OpenGL, Cg]. CEIT, Spain. 2005-2008;
 - viewitLib is a framework developed by CEIT for building medical applications that have a strong visualization work-flow. It includes support for several visualization widgets such as 2D/3D slices and volumetric visualization, it provides a set of commonly used interaction tools and it is easily customizable. It has been used for quickly building of several applications, such as the ones listed in this section. [C++, Qt4, VTK, ITK, OpenGL, GLSL]. CEIT, Spain. 2009-2013;
 
 ### ⏮ Previous Positions
@@ -185,12 +200,8 @@ _Projects under NDA are not listed here._
 
 ### 🥇 Acknowledgements and Awards
 
-- Mention "Sobresaliente cum laude". PhD Thesis. University of Navarra, Spain. 2010;
 - Third place in the "IEEE competition - INELECTRA 2006" with the project "UC-geoModel: a synthetic modeling tool of geological media for oil exploration". IEEE Venezuela Section. 2006;
-- "Summa cum laude" honorific mention. Computer Science, MS. University of Carabobo, Venezuela. 2005;
-- Best student of the Computer Science MS promotion. University of Carabobo, Venezuela. Dec. 2005;
 - "Batalla de Carabobo" order in its Third Class for Academic Performance. Government of Carabobo, Venezuela. 2005;
-- Best student of the School of Science and Technology. University of Carabobo, Venezuela. 2001-2002, 2002-2003, 2003-2004, 2004-2005;
 - Participation in the VII Programming South American Conquest by the ACM. Maracaibo, Venezuela. 2003;
 
 ### 📋 Backstage
